@@ -1,0 +1,30 @@
+.main-footer {
+background-color: var(--bg-secondary);
+border-top: 1px solid var(--border-color);
+padding: 40px 20px;
+text-align: center;
+margin-top: 60px;
+}
+
+.footer-content {
+max-width: 600px;
+margin: 0 auto;
+}
+
+.footer-phrase {
+font-style: italic;
+color: var(--text-main);
+font-size: 1.1rem;
+margin-bottom: 15px;
+}
+
+.footer-credits {
+font-size: 0.9rem;
+color: var(--text-muted);
+margin-bottom: 5px;
+}
+
+.footer-rights {
+font-size: 0.8rem;
+color: var(--text-muted);
+}

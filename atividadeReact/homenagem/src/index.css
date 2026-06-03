@@ -1,0 +1,80 @@
+:root {
+  --bg-primary: #f8f9fa;
+  --bg-secondary: #ffffff;
+  --text-main: #2b2d42;
+  --text-muted: #6c757d;
+  --accent-soft: #e8dbfc; /* Tom lavanda suave para IA/Memórias */
+  --accent-dark: #6f42c1;
+  --border-color: #e9ecef;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 8px 16px rgba(0,0,0,0.08);
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* abaixo estão os estilos específicos de cada componente, organizados por pasta para facilitar a manutenção e leitura do código. */
+
+/* Estilização dos Cards Globais com Box Shadow e Hover (Requisito 3 do projeto) */
+.custom-card {
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Sombra suave padrão */
+  transition: all 0.3s ease; /* Transição para o efeito suave */
+  border: 1px solid #e9ecef;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px); /* Eleva o card de forma suave */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1); /* Sombra mais densa no hover */
+}
+
+.card-image-wrapper {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.custom-card:hover .card-image {
+  transform: scale(1.02); /* Leve zoom dinâmico na foto ao passar o mouse */
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #2b2d42;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #6c757d;
+}
